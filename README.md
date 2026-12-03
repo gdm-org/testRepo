@@ -1,6 +1,6 @@
 # testRepo
 
-Hello! 👋🏻
+Hello! 👋🏻 a message from Lorenzo...
 
 
 [![CI_protezione del main](https://github.com/gdm-org/testRepo/actions/workflows/CI_protezione_del_main.yml/badge.svg)](https://github.com/gdm-org/testRepo/actions/workflows/CI_protezione_del_main.yml)
